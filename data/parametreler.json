@@ -1,0 +1,279 @@
+{
+ "surum": "2026-12-02.1",
+ "guncelleme": "2026-12-02",
+ "not": "İlk GitHub sürümü — artifact veritabanından taşındı",
+ "aileler": {
+  "E-BIKE": {
+   "ambalaj": 0,
+   "bara": 0,
+   "bms": 3.6,
+   "civata": 0,
+   "kablo": 0.1721,
+   "kasaKwh": 23.3333,
+   "konn": 0,
+   "makaron": 0.7344,
+   "modul": 0.055,
+   "pabuc": 0.1662,
+   "urunler": [
+    "36V 15Ah",
+    "36V 20Ah"
+   ]
+  },
+  "ESS": {
+   "ambalaj": 8.8577,
+   "bara": 0.0619,
+   "bms": 75.5865,
+   "civata": 2.3803,
+   "kablo": 3.7672,
+   "kasaKwh": 7.2474,
+   "konn": 19.422,
+   "makaron": 0.0507,
+   "modul": 2.0874,
+   "pabuc": 9.6281,
+   "urunler": [
+    "5kWh High Voltage",
+    "5kWh Pro Low Voltage",
+    "5kWh Eco Low Voltage",
+    "15kWh Low Voltage"
+   ]
+  },
+  "FORKLIFT": {
+   "ambalaj": 8,
+   "bara": 0.3582,
+   "bms": 543,
+   "civata": 5.5618,
+   "kablo": 56.8617,
+   "kasaKwh": 66.3967,
+   "konn": 26.63,
+   "makaron": 0.0831,
+   "modul": 2.8009,
+   "pabuc": 15.113,
+   "urunler": [
+    "48V 420Ah",
+    "48V 608Ah",
+    "80V 420Ah",
+    "80V 608Ah",
+    "80V 304Ah"
+   ]
+  },
+  "MANLIFT": {
+   "ambalaj": 7,
+   "bara": 0.5261,
+   "bms": 168.6877,
+   "civata": 3.2543,
+   "kablo": 37.4473,
+   "kasaKwh": 11.0089,
+   "konn": 7.8585,
+   "makaron": 1.0131,
+   "modul": 1.1053,
+   "pabuc": 6.7774,
+   "urunler": [
+    "Eklemli Manlift 24V 72Ah (T15)",
+    "Eklemli Manlift 24V 105Ah (T16)",
+    "Eklemli Manlift 24V 210Ah (T17)",
+    "Eklemli Manlift 48V 105Ah (T17)",
+    "Eklemli Manlift 48V 210Ah (T18)",
+    "48V 315Ah",
+    "48V 420Ah",
+    "24V 304Ah"
+   ]
+  },
+  "TRANSPALET": {
+   "ambalaj": 8,
+   "bara": 0.4059,
+   "bms": 49,
+   "civata": 3.4638,
+   "kablo": 13.0435,
+   "kasaKwh": 21.5622,
+   "konn": 13.048,
+   "makaron": 0.2331,
+   "modul": 1.126,
+   "pabuc": 10.3154,
+   "urunler": [
+    "24V 105Ah",
+    "24V 210Ah"
+   ]
+  },
+  "TÜMÜ": {
+   "ambalaj": 7.0205,
+   "bara": 0.3361,
+   "bms": 212.9546,
+   "civata": 3.3472,
+   "kablo": 29.7803,
+   "kasaKwh": 25.6588,
+   "konn": 14.2763,
+   "makaron": 0.5075,
+   "modul": 1.598,
+   "pabuc": 9.0124,
+   "urunler": [
+    "48V 420Ah",
+    "48V 608Ah",
+    "80V 420Ah",
+    "80V 608Ah",
+    "80V 304Ah",
+    "24V 105Ah",
+    "24V 210Ah",
+    "Eklemli Manlift 24V 72Ah (T15)",
+    "Eklemli Manlift 24V 105Ah (T16)",
+    "Eklemli Manlift 24V 210Ah (T17)",
+    "Eklemli Manlift 48V 105Ah (T17)",
+    "Eklemli Manlift 48V 210Ah (T18)",
+    "48V 315Ah",
+    "48V 420Ah",
+    "24V 304Ah",
+    "5kWh High Voltage",
+    "5kWh Pro Low Voltage",
+    "5kWh Eco Low Voltage",
+    "15kWh Low Voltage",
+    "36V 15Ah",
+    "36V 20Ah"
+   ]
+  }
+ },
+ "hucreler": [
+  {
+   "ad": "EVE LF105",
+   "ah": 105,
+   "durum": "kesin",
+   "fiyat": 27,
+   "kimya": "LFP",
+   "kod": "LF105",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "EVE LF100LA",
+   "ah": 100,
+   "durum": "kesin",
+   "fiyat": 31.75,
+   "kimya": "LFP",
+   "kod": "LF100LA",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "EVE LF304",
+   "ah": 304,
+   "durum": "kesin",
+   "fiyat": 65,
+   "kimya": "LFP",
+   "kod": "LF304",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "CALB 72Ah",
+   "ah": 72,
+   "durum": "kesin",
+   "fiyat": 18.75,
+   "kimya": "LFP",
+   "kod": "CALB72",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "EVE LF230",
+   "ah": 230,
+   "durum": "tahmini",
+   "fiyat": 50,
+   "kimya": "LFP",
+   "kod": "LF230",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "EVE LF280K",
+   "ah": 280,
+   "durum": "tahmini",
+   "fiyat": 58,
+   "kimya": "LFP",
+   "kod": "LF280K",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "EVE MB31 314Ah",
+   "ah": 314,
+   "durum": "tahmini",
+   "fiyat": 66,
+   "kimya": "LFP",
+   "kod": "MB31",
+   "max": 3.65,
+   "min": 2.8,
+   "tip": "Prizmatik",
+   "v": 3.2
+  },
+  {
+   "ad": "NMC 21700 5Ah",
+   "ah": 5,
+   "durum": "kesin",
+   "fiyat": 2.4,
+   "kimya": "NMC",
+   "kod": "NMC21700-5",
+   "max": 4.2,
+   "min": 2.5,
+   "tip": "Silindirik",
+   "v": 3.6
+  },
+  {
+   "ad": "Molicel P45B 21700",
+   "ah": 4.5,
+   "durum": "tahmini",
+   "fiyat": 4.5,
+   "kimya": "NMC",
+   "kod": "P45B",
+   "max": 4.2,
+   "min": 2.5,
+   "tip": "Silindirik",
+   "v": 3.6
+  },
+  {
+   "ad": "Samsung 35E 18650",
+   "ah": 3.5,
+   "durum": "tahmini",
+   "fiyat": 2.3,
+   "kimya": "NMC",
+   "kod": "35E",
+   "max": 4.2,
+   "min": 2.65,
+   "tip": "Silindirik",
+   "v": 3.6
+  },
+  {
+   "ad": "CATL NMC 50Ah prizmatik",
+   "ah": 50,
+   "durum": "tahmini",
+   "fiyat": 30,
+   "kimya": "NMC",
+   "kod": "NMC50",
+   "max": 4.2,
+   "min": 3,
+   "tip": "Prizmatik",
+   "v": 3.7
+  }
+ ],
+ "kaynak": "CATALESS Üretim Planlama reçeteleri ve malzeme fiyatları (21 ürün, 144 malzeme), 2026-11-29 itibarıyla",
+ "oranlar": {
+  "amortisman": 0.03,
+  "finans": 0.02,
+  "garanti": 0.03,
+  "genel": 0.05,
+  "iscilik": 0.12
+ },
+ "sistemBolen": {
+  "LFP": 3,
+  "NMC": 3.6
+ }
+}
