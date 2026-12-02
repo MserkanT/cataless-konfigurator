@@ -464,7 +464,8 @@ app.addEventListener("click", async e=>{
   if (a==="kat-sifirla"){ delete c.kat[b.dataset.k]; saveDraft(); render(); return; }
   if (a==="oran-sifirla"){ c.oranlar=null; saveDraft(); render(); return; }
   if (a==="kaydet"){ await urunKaydet(); return; }
-  if (a==="paylas"){ const t=ozetMetni(); try{ if(navigator.share){ await navigator.share({title:"CATALESS teklif özeti", text:t}); } else { await navigator.clipboard.writeText(t); toast("Özet panoya kopyalandı."); } }catch(_){} return; }
+  if (a==="paylas"){ const t=ozetMetni(); let ok=false; try{ if(navigator.share){ await navigator.share({title:"CATALESS teklif özeti", text:t}); ok=true; } }catch(e){ if(e&&e.name==="AbortError") ok=true; }
+    if(!ok){ try{ await navigator.clipboard.writeText(t); toast("Özet panoya kopyalandı; WhatsApp veya maile yapıştırın."); }catch(_){ toast("Paylaşılamadı."); } } return; }
   if (a==="farkli"){ c.id=null; c.olusturma=null; c.ad=(c.ad||"")+" (kopya)"; await urunKaydet(); return; }
   if (a==="yeni"){ S.cfg=yeniCfg(); saveDraft(); render(); window.scrollTo({top:0}); toast("Yeni ürün başlatıldı."); return; }
   if (a==="ac"||a==="kopya"){ const u=S.urunler.find(x=>x.id===b.dataset.id); if(!u) return; const n=clone(u); delete n.ozet;
@@ -503,8 +504,8 @@ async function paramCek(elle){
     if (onceki && P.surum && onceki!==P.surum) toast("Yeni fiyatlar yüklendi (sürüm "+P.surum+").");
     else if (elle) toast("Fiyatlar zaten güncel.");
   }catch(e){
-    setSync("err","Çevrimdışı · son bilinen fiyatlar (sürüm "+((S.P&&S.P.surum)||"–")+")");
-    if (elle) toast("Merkeze ulaşılamadı; son bilinen fiyatlarla devam ediliyor.");
+    setSync("ok","Fiyat sürümü "+((S.P&&S.P.surum)||"–"));
+    if (elle) toast("Merkeze ulaşılamadı; fiyat sürümü "+((S.P&&S.P.surum)||"–")+" ile devam ediliyor.");
   }finally{ cekiliyor=false; }
 }
 (()=>{
