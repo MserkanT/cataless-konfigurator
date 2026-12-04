@@ -4,7 +4,7 @@ maliyet = malzeme × (1 + gider oranları toplamı)   (Üretim Planlama ile ayn�
 Bayi dosyasında b = maliyet × (1 + GIZLI_KAR): bayi bunu "Cataless maliyeti" olarak görür,
 anlaşılan oran (ör. %16) doğrudan bunun üstüne eklenir (c = 1, taban yok)."""
 import json, sys, re
-GIZLI_KAR = 0.10
+GIZLI_KAR = 0.05
 K = json.load(open(sys.argv[1])); surum = sys.argv[2]; ic_out, bayi_out = sys.argv[3], sys.argv[4]
 M = {m[0]: dict(id=m[0], ad=m[1], grup=m[2], birim=m[3], fiyat=m[4], durum=m[5]) for m in K["malzemeler"]}
 rsum = sum(K["oranlar"].values())
