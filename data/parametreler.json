@@ -1,6 +1,6 @@
 {
- "surum": "2026-12-02.1",
- "guncelleme": "2026-12-02",
+ "surum": "2026-12-04.1",
+ "guncelleme": "2026-12-04",
  "not": "İlk GitHub sürümü — artifact veritabanından taşındı",
  "aileler": {
   "E-BIKE": {
@@ -269,7 +269,7 @@
   "amortisman": 0.03,
   "finans": 0.02,
   "garanti": 0.03,
-  "genel": 0.05,
+  "genel": 0,
   "iscilik": 0.12
  },
  "sistemBolen": {
