@@ -1,4 +1,21 @@
-<!doctype html><html lang="tr"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="tr"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>
+.ol-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.ol-kart{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.ol-img{display:block;background:#fff;padding:10px;border-bottom:1px solid var(--line)}
+.ol-img img{display:block;width:100%;height:220px;object-fit:contain}
+.ol-bil{padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.ol-bil h3{margin:0;font-size:15px;color:var(--accent)}
+.ol-kod{font-size:12px;color:var(--ink-3);margin-top:-6px}
+.ol-dis{display:flex;flex-direction:column;padding:8px 10px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line)}
+.ol-dis span{font-size:12px;color:var(--ink-2)}.ol-dis b{font-size:17px;color:var(--accent);font-variant-numeric:tabular-nums}.ol-dis small{font-size:11.5px;color:var(--ink-3)}
+.ol-bil ul{list-style:none;margin:0;padding:0}
+.ol-bil li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dotted var(--line);font-size:13px}
+.ol-bil li span{color:var(--ink-2)}
+.ol-kg{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-radius:6px;background:var(--orange);color:#fff}
+.ol-kg span{font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:12px}.ol-kg b{font-size:22px;font-weight:800}
+.ol-yok{margin:0;padding:10px 16px 14px 32px;line-height:1.8}
+</style>
+</head><body>
 <title>CATALESS Ürün Konfigüratörü</title>
 <meta name="theme-color" content="#FFFFFF">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -140,6 +157,7 @@ dl.kv .sep{grid-column:1/-1;border-top:1px solid var(--line-2);margin:4px 0}
       <a href="#konfigurator"><span class="n">1</span>Yeni Ürün</a>
       <a href="#urunler"><span class="n">2</span>Kayıtlı Ürünler</a>
       <a href="#parametreler"><span class="n">3</span>Hücreler ve Ortalamalar</a>
+      <a href="#olculer"><span class="n">4</span>Ürün Ölçüleri</a>
     </nav>
   </div></div>
 </header>
@@ -289,14 +307,26 @@ function ozetMetni(){
 }
 
 // ---------------------------------------------------------------- görünümler
-const VIEWS=["konfigurator","urunler","parametreler"];
+const VIEWS=["konfigurator","urunler","parametreler","olculer"];
 function view(){ const h=(location.hash||"").slice(1); return VIEWS.includes(h)?h:"konfigurator"; }
+const OLCU=[{"code": "CL48FR420", "name_tr": "Forklift Lityum Batarya 48V 420Ah", "gorsel": "assets/urun/f48420.jpg", "olcu": "830 × 630 × 593,5 mm", "olcu_eks": "U × G × Y", "olcu_not": "kaldırma halkaları hariç", "agirlik_kg": 920, "detay": ["Uzunluk: 830 mm", "Genişlik: 630 mm", "Yükseklik: 593,5 mm"]}, {"code": "CL48FR608", "name_tr": "Forklift Lityum Batarya 48V 608Ah", "gorsel": "assets/urun/f48608.jpg", "olcu": "830 × 740 × 593,5 mm", "olcu_eks": "U × G × Y", "olcu_not": "kaldırma halkaları hariç", "agirlik_kg": 1200, "detay": ["Uzunluk: 830 mm", "Genişlik: 740 mm", "Yükseklik: 593,5 mm"]}, {"code": "CL80FR420", "name_tr": "Forklift Lityum Batarya 80V 420Ah", "gorsel": "assets/urun/f80420.jpg", "olcu": "1.028 × 711 × 592 mm", "olcu_eks": "U × G × Y", "olcu_not": "kaldırma halkaları hariç", "agirlik_kg": 1200, "detay": ["Uzunluk: 1.028 mm", "Genişlik: 711 mm", "Yükseklik: 592 mm"]}, {"code": "CL80FR608", "name_tr": "Forklift Lityum Batarya 80V 608Ah"}, {"code": "CL24TR105", "name_tr": "Transpalet Lityum Batarya 24V 105Ah", "gorsel": "assets/urun/tp.jpg", "olcu": "620 × 147 × 534,61 mm", "olcu_eks": "U × G × Y", "olcu_not": "konnektör ve kulplar dahil", "detay": ["Gövde yüksekliği: 502 mm"]}, {"code": "CL24TR210", "name_tr": "Transpalet Lityum Batarya 24V 210Ah", "gorsel": "assets/urun/tp.jpg", "olcu": "620 × 147 × 534,61 mm", "olcu_eks": "U × G × Y", "olcu_not": "konnektör ve kulplar dahil", "detay": ["Gövde yüksekliği: 502 mm"]}, {"code": "CL24EM72-T15", "name_tr": "Eklemli Manlift Lityum Batarya 24V 72Ah (T15)", "gorsel": "assets/urun/t15.jpg", "olcu": "308 × 200 × 195,61 mm", "olcu_eks": "U × G × Y", "olcu_not": "konnektörler dahil", "detay": ["Gövde yüksekliği: 163 mm"]}, {"code": "CL24EM105-T16", "name_tr": "Eklemli Manlift Lityum Batarya 24V 105Ah (T16)", "gorsel": "assets/urun/t16.jpg", "olcu": "504 × 180 × 253 mm", "olcu_eks": "U × G × Y", "olcu_not": "montaj ayakları ve kulplar dahil", "detay": ["Gövde (U × G × Y): 446 × 180 × 240 mm"]}, {"code": "CL24EM210-T17", "name_tr": "Eklemli Manlift Lityum Batarya 24V 210Ah (T17)", "gorsel": "assets/urun/t17.jpg", "olcu": "500 × 320 × 253 mm", "olcu_eks": "U × G × Y", "olcu_not": "montaj ayakları ve kulplar dahil", "detay": ["Gövde (U × G × Y): 446 × 320 × 240 mm"]}, {"code": "CL48EM105-T17", "name_tr": "Eklemli Manlift Lityum Batarya 48V 105Ah (T17)", "gorsel": "assets/urun/t17.jpg", "olcu": "500 × 320 × 253 mm", "olcu_eks": "U × G × Y", "olcu_not": "montaj ayakları ve kulplar dahil", "detay": ["Gövde (U × G × Y): 446 × 320 × 240 mm"]}, {"code": "CL48EM210-T18", "name_tr": "Eklemli Manlift Lityum Batarya 48V 210Ah (T18)", "gorsel": "assets/urun/t18.jpg", "olcu": "793,6 × 300 × 273 mm", "olcu_eks": "U × G × Y", "olcu_not": "montaj ayakları, konnektör ve kulplar dahil", "detay": ["Gövde (U × G × Y): 739,6 × 300 × 253 mm"]}, {"code": "CL48ML315", "name_tr": "Manlift Lityum Batarya 48V 315Ah"}, {"code": "CL48ML420", "name_tr": "Manlift Lityum Batarya 48V 420Ah"}, {"code": "CL48ES100-HV", "name_tr": "Enerji Depolama Modülü 5kWh HV", "gorsel": "assets/urun/ess5.jpg", "olcu": "592,2 × 486,1 × 159,2 mm", "olcu_eks": "D × G × Y", "olcu_not": "ön kulplar ve rack kulakları dahil", "detay": ["Gövde (D × G × Y): 552,2 × 446,5 × 159,2 mm"]}, {"code": "CL48ES100-LVP", "name_tr": "Enerji Depolama Modülü 5kWh LV Pro", "gorsel": "assets/urun/ess5.jpg", "olcu": "592,2 × 486,1 × 159,2 mm", "olcu_eks": "D × G × Y", "olcu_not": "ön kulplar ve rack kulakları dahil", "detay": ["Gövde (D × G × Y): 552,2 × 446,5 × 159,2 mm"]}, {"code": "CL48ES100-LVE", "name_tr": "Enerji Depolama Modülü 5kWh LV Eco", "gorsel": "assets/urun/ess5.jpg", "olcu": "592,2 × 486,1 × 159,2 mm", "olcu_eks": "D × G × Y", "olcu_not": "ön kulplar ve rack kulakları dahil", "detay": ["Gövde (D × G × Y): 552,2 × 446,5 × 159,2 mm"]}, {"code": "CL48ES304-LV", "name_tr": "Enerji Depolama Ünitesi 15kWh LV"}, {"code": "CL36EB15", "name_tr": "E-Bike Lityum Batarya 36V 15Ah"}, {"code": "CL36EB20", "name_tr": "E-Bike Lityum Batarya 36V 20Ah"}, {"code": "CL24ML304", "name_tr": "Manlift Lityum Batarya 24V 304Ah"}, {"code": "CL80FR304", "name_tr": "Forklift Lityum Batarya 80V 304Ah"}];
+function vOlcu(){
+  const nf=new Intl.NumberFormat("tr-TR");
+  const kart=OLCU.map(u=>u.gorsel?`<article class="ol-kart"><a class="ol-img" href="${esc(u.gorsel)}" target="_blank" rel="noopener"><img src="${esc(u.gorsel)}" alt="${esc(u.name_tr)} 3D görünüş" loading="lazy"></a>
+    <div class="ol-bil"><h3>${esc(u.name_tr)}</h3><div class="ol-kod">${esc(u.code)}</div>
+    <div class="ol-dis"><span>Dış ölçü (${esc(u.olcu_eks)})</span><b>${esc(u.olcu)}</b><small>${esc(u.olcu_not||"")}</small></div>
+    ${(u.detay||[]).length?`<ul>${u.detay.map(d=>{const k=d.indexOf(":");return `<li><span>${esc(d.slice(0,k))}</span><b>${esc(d.slice(k+1).trim())}</b></li>`;}).join("")}</ul>`:""}
+    ${u.agirlik_kg?`<div class="ol-kg"><span>Ağırlık</span><b>${nf.format(u.agirlik_kg)} kg</b></div>`:""}</div></article>`:"").join("");
+  const yok=OLCU.filter(u=>!u.gorsel).map(u=>`<li>${esc(u.name_tr)} <span class="note">${esc(u.code)}</span></li>`).join("");
+  return `<h1 class="view">Ürün ölçüleri</h1><p class="lead">Standart ürünlerin teknik çizimlerinden 3D görünüş, dış ölçü ve ağırlık. Görsele dokunarak büyütün.</p>
+  <div class="ol-grid">${kart}</div>${yok?`<div class="panel" style="margin-top:16px"><div class="ph"><h2>Çizimi bekleniyor</h2></div><ul class="ol-yok">${yok}</ul></div>`:""}`;
+}
 function render(){
   for (const a of document.querySelectorAll("#tabs a")) { if (a.getAttribute("href")==="#"+view()) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); }
   if (!S.P) return;
   const act=document.activeElement, fid=act&&act.id, sel=fid&&act.selectionStart!=null?[act.selectionStart,act.selectionEnd]:null;
   const v=view();
-  const html = v==="urunler" ? vUrunler() : v==="parametreler" ? vParam() : vKonfig();
+  const html = v==="urunler" ? vUrunler() : v==="parametreler" ? vParam() : v==="olculer" ? vOlcu() : vKonfig();
   $("#app").innerHTML = (S.canWrite?"":`<div class="banner bad">Bu görünümde değişiklik kaydedilemiyor; hesaplama çalışır ama kayıt yapılamaz.</div>`) + html;
   if (fid) { const el=document.getElementById(fid); if (el) { el.focus({preventScroll:true}); if (sel&&el.setSelectionRange) try{el.setSelectionRange(sel[0],sel[1]);}catch(_){} } }
 }
